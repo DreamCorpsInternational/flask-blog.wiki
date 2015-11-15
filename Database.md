@@ -9,7 +9,7 @@ $ source venv/bin/activate &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;              #Acti
 
 $ python sql.py&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp; &nbsp; &nbsp;#Execute the sql python file <br>
 
-$ sqlite3 sample.db &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; #Go to the "sample" database <br>
+$ sqlite3 blog.db &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; #Go to the "sample" database <br>
 
 sqlite3>select * from entry &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;            #Select all the data in the "entry" table <br>
 
