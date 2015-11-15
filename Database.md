@@ -13,5 +13,5 @@ $ sqlite3 sample.db &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&
 
 sqlite3>select * from entry &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;            #Select all the data in the "entry" table <br>
 
-sqlite3> .exit &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp;  #Exit from the sqlite command line <br>
+sqlite3> .exit &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp;  #Exit from the sqlite command line <br>
 </p>
